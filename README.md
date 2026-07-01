@@ -4,13 +4,13 @@
 
 I design, build and operate production AI systems end-to-end. My focus is agentic architectures: autonomous coding-agent orchestration, MCP tool servers, RAG, multi-provider LLM routing, and the token-cost and evaluation engineering that keeps them reliable and affordable in production.
 
-25+ years writing software - from two decades on a business-critical global system at BT, to founding and building entire SaaS platforms single-handed.
+25+ years writing software - from two decades on a business-critical global system at BT to founding and building entire SaaS platforms end-to-end. These days I build *with* agents as much as by hand: Stakker runs the fleets of coding agents that develop and maintain the rest of my estate.
 
 ---
 
 ## What I'm building
 
-**Stakker** - a production multi-agent orchestration platform that runs fleets of autonomous, headless coding agents against a shared backlog. A six-repo system (Laravel/PostgreSQL API, TypeScript/Bun CLI, React + Tauri desktop & web, native SwiftUI iOS, tmux/launchd supervisor) with per-task model routing across five inference runtimes, prompt-cache-aware token economics, automated eval loops, and agent-health circuit-breakers.
+**Stakker** - a production multi-agent orchestration platform that runs fleets of autonomous, headless coding agents against a shared backlog. A six-repo system (Laravel/PostgreSQL API, TypeScript/Bun CLI, React + Tauri desktop & web, native SwiftUI iOS, tmux/launchd supervisor) with per-task model routing across five inference runtimes, prompt-cache-aware token economics, automated eval loops, and agent-health circuit-breakers. It's also the engine room for the two platforms below - the force multiplier that lets one engineer operate at team scale.
 
 **Amplifi-Qx** - a 21-project, 8-language B2B SaaS platform that runs an entire signal-booster business end-to-end. Includes a 30-agent AI system on Google ADK, a custom MCP server exposing 100+ access-controlled tools with row-level ACLs, Qdrant-backed RAG memory, and a resilient TimescaleDB hardware-integration service.
 
@@ -31,6 +31,8 @@ I design, build and operate production AI systems end-to-end. My focus is agenti
 ## Available for contract work
 
 Outside-IR35 AI & full-stack engineering — UK / remote.
+
+Happy operating solo or embedded in an existing team.
 
 📧 john@johncbaker.co.uk  ·  🌐 [johncbaker.co.uk](https://johncbaker.co.uk)
 
